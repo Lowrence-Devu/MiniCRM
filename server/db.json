@@ -1,0 +1,13 @@
+{
+  "users": [
+    { "id": 1, "name": "Admin", "email": "admin@example.com", "password": "admin", "role": "Admin" },
+    { "id": 2, "name": "User", "email": "user@example.com", "password": "user", "role": "User" }
+  ],
+  "customers": [
+    { "id": 1, "name": "Acme Inc", "email": "info@acme.com", "phone": "1234567890", "company": "Acme" }
+  ],
+  "leads": [
+    { "id": 1, "customerId": 1, "title": "Website redesign", "description": "New site", "status": "New", "value": 5000, "createdAt": "2025-01-01T00:00:00.000Z" }
+  ]
+}
+
